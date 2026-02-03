@@ -1,0 +1,4 @@
+type,amount,category,date,note
+Income,50000,Salary,2026-02-01,Monthly salary
+Expense,1200,Rent,2026-02-05,
+Expense,300,Food,2026-02-10,
